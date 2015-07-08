@@ -1,4 +1,3 @@
 Welcome to the Drivetrain wiki!
 
-
-[Hi][[drivetrain]]
+[[Hi | drivetrain]]
